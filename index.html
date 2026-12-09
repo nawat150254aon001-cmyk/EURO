@@ -12,9 +12,9 @@ nav{position:sticky;top:0;background:rgba(11,16,29,0.92);backdrop-filter:blur(6p
 .brand{color:#facc15;font-weight:700;letter-spacing:1px}
 .nav-links a{color:#cbd5e1;text-decoration:none;font-size:13px;margin-left:10px}
 .container{max-width:480px;margin:0 auto;padding:15px}
-.hero{text-align:center;padding:30px 15px;background:linear-gradient(rgba(8,12,20,0.65),rgba(8,12,20,0.88)),url('cover.jpg') center/cover no-repeat;border-radius:16px;margin-bottom:20px;border:1px solid #eab308;box-shadow:0 4px 20px rgba(234,179,8,0.15)}
+.hero{text-align:center;padding:30px 15px;background:linear-gradient(rgba(8,12,20,0.55),rgba(8,12,20,0.85)),url('cover.jpg') center/cover no-repeat;border-radius:16px;margin-bottom:20px;border:1px solid #eab308;box-shadow:0 4px 20px rgba(234,179,8,0.15)}
 .badge{display:inline-block;padding:4px 12px;border:1px solid #facc15;color:#facc15;background:rgba(0,0,0,0.6);border-radius:20px;font-size:11px;font-weight:600;margin-bottom:10px}
-.clock-box{background:rgba(13,19,34,0.85);backdrop-filter:blur(4px);border:1px solid #334155;border-radius:12px;padding:15px;margin-top:15px}
+.clock-box{background:rgba(13,19,34,0.82);backdrop-filter:blur(4px);border:1px solid #334155;border-radius:12px;padding:15px;margin-top:15px}
 #clock{font-size:34px;font-weight:700;letter-spacing:2px;color:#fff}
 #date{font-size:13px;color:#e2e8f0;margin-top:4px}
 .sec{font-size:18px;font-weight:600;margin:25px 0 12px;color:#facc15}
@@ -108,20 +108,6 @@ td:last-child,th:last-child{text-align:right;color:#facc15;font-weight:600}
 <div class="card danger" style="margin-top:15px">⚠️<br>🔴 เช็คเลขบัญชีกลางก่อนโอนเงินทุกครั้งนะครับ โอนผิดไม่รับผิดชอบทุกกรณีนะครับ 🔴</div>
 </div>
 
-<script>
-function runClock(){
-var d=new Date();
-document.getElementById('clock').innerText=d.toTimeString().split(' ')[0];
-var days=['วันอาทิตย์','วันจันทร์','วันอังคาร','วันพุธ','วันพฤหัสบดี','วันศุกร์','วันเสาร์'];
-var months=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
-document.getElementById('date').innerText=days[d.getDay()]+'ที่ '+d.getDate()+' '+months[d.getMonth()] LegalYear();
-function LegalYear(){return ' '+(d.getFullYear()+543);}
-}
-setInterval(runClock,1000);runClock();
-function cp(id){navigator.clipboard.writeText(document.getElementById(id).innerText);alert('คัดลอกเรียบร้อยแล้ว!');}
-</script>
-</body>
-</html>
 <script>
 function runClock(){
 var d=new Date();
