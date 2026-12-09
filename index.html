@@ -162,6 +162,49 @@
 
     <div class="footer">© EURO MIDDLEMAN SYSTEM</div>
 </div>
+div>
+<script>
+    function updateClock() {
+        var now = new Date();
+        var h = now.getHours();
+        var m = now.getMinutes();
+        var s = now.getSeconds();
+        if (h < 10) h = "0" + h;
+        if (m < 10) m = "0" + m;
+        if (s < 10) s = "0" + s;
+        document.getElementById("clock").innerHTML = h + ":" + m + ":" + s;
+
+        var days = ["วันอาทิตย์", "วันจันทร์", "วันอังคาร", "วันพุธ", "วันพฤหัสบดี", "วันศุกร์", "วันเสาร์"];
+        var months = ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"];
+        var dateText = days[now.getDay()] + "ที่ " + now.getDate() + " " + months[now.getMonth()] + " " + (now.getFullYear() + 543);
+        document.getElementById("date").innerHTML = dateText;
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    function copySingle(text, btn) {
+        var el = document.createElement("textarea");
+        el.value = text;
+        document.body.appendChild(el);
+        el.select();
+        document.execCommand("copy");
+        document.body.removeChild(el);
+        var oldText = btn.innerHTML;
+        btn.innerHTML = "✅ คัดลอกเรียบร้อยแล้ว!";
+        setTimeout(function() { btn.innerHTML = oldText; }, 2000);
+    }
+
+    function copyText(elementId, btn) {
+        var container = document.getElementById(elementId);
+        var lines = [];
+        for (var i = 0; i < container.children.length; i++) {
+            lines.push(container.children[i].innerText.trim());
+        }
+        copySingle(lines.join("\n"), btn);
+    }
+</script>
+</body>
+</html>
 
 
     
