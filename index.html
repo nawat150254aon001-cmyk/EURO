@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>กฎกลางและช่องทางโอน - ณัฐรพล</title>
+<title>EURO - กฎกลางและช่องทางโอน</title>
 <link href="https://googleapis.com" rel="stylesheet">
 <style>
 *{box-sizing:border-box;font-family:'Prompt',sans-serif;margin:0;padding:0}
 body{background:#080c14;color:#fff;padding-bottom:40px}
-nav{position:sticky;top:0;background:#0b101d;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e293b;z-index:100}
-.brand{color:#38bdf8;font-weight:700}
+nav{position:sticky;top:0;background:rgba(11,16,29,0.92);backdrop-filter:blur(6px);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e293b;z-index:100}
+.brand{color:#facc15;font-weight:700;letter-spacing:1px}
 .nav-links a{color:#cbd5e1;text-decoration:none;font-size:13px;margin-left:10px}
 .container{max-width:480px;margin:0 auto;padding:15px}
-.hero{text-align:center;padding:25px 15px;background:radial-gradient(circle at top,#1b2845 0%,#080c14 80%);border-radius:16px;margin-bottom:20px;border:1px solid #1e293b}
-.badge{display:inline-block;padding:4px 12px;border:1px solid #38bdf8;color:#38bdf8;border-radius:20px;font-size:11px;margin-bottom:10px}
-.clock-box{background:#0d1322;border:1px solid #1e293b;border-radius:12px;padding:15px;margin-top:15px}
-#clock{font-size:34px;font-weight:700;letter-spacing:2px}
-#date{font-size:13px;color:#94a3b8;margin-top:4px}
-.sec{font-size:18px;font-weight:600;margin:25px 0 12px;color:#38bdf8}
+.hero{text-align:center;padding:30px 15px;background:linear-gradient(rgba(8,12,20,0.65),rgba(8,12,20,0.88)),url('cover.jpg') center/cover no-repeat;border-radius:16px;margin-bottom:20px;border:1px solid #eab308;box-shadow:0 4px 20px rgba(234,179,8,0.15)}
+.badge{display:inline-block;padding:4px 12px;border:1px solid #facc15;color:#facc15;background:rgba(0,0,0,0.6);border-radius:20px;font-size:11px;font-weight:600;margin-bottom:10px}
+.clock-box{background:rgba(13,19,34,0.85);backdrop-filter:blur(4px);border:1px solid #334155;border-radius:12px;padding:15px;margin-top:15px}
+#clock{font-size:34px;font-weight:700;letter-spacing:2px;color:#fff}
+#date{font-size:13px;color:#e2e8f0;margin-top:4px}
+.sec{font-size:18px;font-weight:600;margin:25px 0 12px;color:#facc15}
 .card{background:#0f1626;border:1px solid #1e293b;border-radius:10px;padding:12px;margin-bottom:10px;font-size:14px;line-height:1.5}
 .danger{background:#230f12;border-color:#7f1d1d;color:#fca5a5;text-align:center}
 .warn{background:#1a120b;border-color:#78350f;color:#fcd34d;text-align:center}
@@ -28,17 +28,17 @@ nav{position:sticky;top:0;background:#0b101d;padding:12px 16px;display:flex;just
 table{width:100%;border-collapse:collapse;margin-top:8px}
 td,th{padding:9px 4px;border-bottom:1px solid #162033;font-size:14px}
 th{color:#94a3b8;font-size:12px;text-align:left}
-td:last-child,th:last-child{text-align:right;color:#38bdf8;font-weight:600}
+td:last-child,th:last-child{text-align:right;color:#facc15;font-weight:600}
 </style>
 </head>
 <body>
-<nav><div class="brand">⚡ MIDDLEMAN</div><div class="nav-links"><a href="#r">กฎกลาง</a><a href="#c">กฎเช็ค</a><a href="#f">ค่ากลาง</a><a href="#b">โอนเงิน</a></div></nav>
+<nav><div class="brand">⚡ EURO</div><div class="nav-links"><a href="#r">กฎกลาง</a><a href="#c">กฎเช็ค</a><a href="#f">ค่ากลาง</a><a href="#b">โอนเงิน</a></div></nav>
 <div class="container">
 <div class="hero">
 <div class="badge">⚡ OFFICIAL MIDDLEMAN</div>
-<h1>🔥 ณัฐรพล 🔥</h1>
-<p style="font-size:13px;color:#94a3b8;margin-top:5px">กลางเกมมาตรฐาน กฎชัดเจน โอนไว ตรวจสอบได้</p>
-<div class="clock-box"><div style="font-size:12px;color:#94a3b8">เวลาปัจจุบัน</div><div id="clock">--:--:--</div><div id="date">กำลังโหลด...</div></div>
+<h1 style="font-size:32px;text-shadow:0 2px 10px #000">🔥 EURO 🔥</h1>
+<p style="font-size:13px;color:#f1f5f9;margin-top:5px;text-shadow:0 1px 5px #000">กลางเกมมาตรฐาน กฎชัดเจน โอนไว ตรวจสอบได้</p>
+<div class="clock-box"><div style="font-size:12px;color:#cbd5e1">เวลาปัจจุบัน</div><div id="clock">--:--:--</div><div id="date">กำลังโหลด...</div></div>
 </div>
 
 <div id="r" class="sec">02 กฎกลาง</div>
@@ -114,7 +114,8 @@ var d=new Date();
 document.getElementById('clock').innerText=d.toTimeString().split(' ')[0];
 var days=['วันอาทิตย์','วันจันทร์','วันอังคาร','วันพุธ','วันพฤหัสบดี','วันศุกร์','วันเสาร์'];
 var months=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
-document.getElementById('date').innerText=days[d.getDay()]+'ที่ '+d.getDate()+' '+months[d.getMonth()]+' '+(d.getFullYear()+543);
+document.getElementById('date').innerText=days[d.getDay()]+'ที่ '+d.getDate()+' '+months[d.getMonth()] LegalYear();
+function LegalYear(){return ' '+(d.getFullYear()+543);}
 }
 setInterval(runClock,1000);runClock();
 function cp(id){navigator.clipboard.writeText(document.getElementById(id).innerText);alert('คัดลอกเรียบร้อยแล้ว!');}
